@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ level.capitalize() }} Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+{% include "navbar.html" %}
+
+<div class="container">
+    <h2>{{ level.capitalize() }} Level Quiz</h2>
+
+    <form method="post" action="/submit_quiz">
+        <!-- Send difficulty level -->
+        <input type="hidden" name="level" value="{{ level }}">
+
+        {% for q in questions %}
+            <div class="quiz-question">
+                <p><strong>{{ loop.index }}. {{ q.question }}</strong></p>
+
+                {% for opt in q.options %}
+                    <label>
+                        <input type="radio" name="{{ q.id }}" value="{{ opt }}" required>
+                        {{ opt }}
+                    </label><br>
+                {% endfor %}
+            </div>
+            <br>
+        {% endfor %}
+
+        <button type="submit">Submit Quiz</button>
+    </form>
+</div>
+
+</body>
+</html>

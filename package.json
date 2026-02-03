@@ -1,0 +1,15 @@
+{
+  "name": "ai-learning-platform",
+  "version": "1.0.0",
+  "description": "AI-powered adaptive learning platform",
+  "scripts": {
+    "start": "npx http-server -p 3000 -a 127.0.0.1",
+    "dev": "npx http-server -p 3000 -a 127.0.0.1",
+    "backend": "python app.py"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "@vitejs/plugin-react": "^5.1.2",
+    "vite": "^7.3.1"
+  }
+}

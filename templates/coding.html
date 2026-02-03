@@ -1,0 +1,125 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+
+    <!-- ================= QUESTION ================= -->
+    <h2>{{ question.title }}</h2>
+    <p>{{ question.description }}</p>
+
+    <!-- ================= EXAMPLES ================= -->
+    {% if question.examples %}
+    <h3>Examples</h3>
+    <ul>
+        {% for ex in question.examples %}
+        <li>
+            <b>Input:</b> {{ ex.input }} |
+            <b>Output:</b> {{ ex.output }}
+        </li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+
+    <!-- ================= LANGUAGE ================= -->
+    <label><b>Language</b></label>
+    <select id="language" onchange="setTemplate()">
+        <option value="python">Python</option>
+        <option value="cpp">C++</option>
+        <option value="java">Java</option>
+    </select>
+
+    <!-- ================= CODE EDITOR ================= -->
+    <textarea id="code" rows="15" style="width:100%; margin-top:10px;"></textarea>
+
+    <!-- ================= BUTTONS ================= -->
+    <div style="margin-top:10px;">
+        <button onclick="resetCode()">Reset Code</button>
+        <button onclick="getHint()">💡 Get Hint</button>
+    </div>
+
+    <!-- ================= HINT BOX ================= -->
+    <div id="hintBox" style="margin-top:15px; display:none;">
+        <h4>Hints</h4>
+        <ul id="hintList"></ul>
+    </div>
+
+    <!-- ================= RUN ================= -->
+    <form method="POST" action="{{ url_for('submit_code', qid=question.id) }}">
+        <input type="hidden" name="level" value="{{ level }}">
+        <input type="hidden" name="language" id="langField">
+        <input type="hidden" name="code" id="hiddenCode">
+
+        <button type="submit" onclick="submitCode()" style="margin-top:15px;">
+            ▶ Run Code
+        </button>
+    </form>
+
+</div>
+
+<script>
+const templates = {
+    python: `def solve():
+    pass
+
+if __name__ == "__main__":
+    solve()`,
+
+    cpp: `#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    
+    return 0;
+}`,
+
+    java: `import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        
+    }
+}`
+};
+
+function setTemplate() {
+    let lang = document.getElementById("language").value;
+    document.getElementById("code").value = templates[lang];
+}
+
+function resetCode() {
+    setTemplate();
+}
+
+function submitCode() {
+    document.getElementById("hiddenCode").value =
+        document.getElementById("code").value;
+    document.getElementById("langField").value =
+        document.getElementById("language").value;
+}
+
+function getHint() {
+    fetch("/get_hint/{{ question.id }}")
+        .then(res => res.json())
+        .then(data => {
+            let box = document.getElementById("hintBox");
+            let list = document.getElementById("hintList");
+            list.innerHTML = "";
+
+            if (!data.hints || data.hints.length === 0) {
+                list.innerHTML = "<li>No hints available</li>";
+            } else {
+                data.hints.forEach(h => {
+                    let li = document.createElement("li");
+                    li.innerText = h;
+                    list.appendChild(li);
+                });
+            }
+
+            box.style.display = "block";
+        });
+}
+
+setTemplate(); // load default
+</script>
+
+{% endblock %}

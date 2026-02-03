@@ -1,0 +1,19 @@
+{
+  "name": "personalized-learning-ai",
+  "version": "2.0.0",
+  "description": "AI-powered adaptive learning platform - Vanilla JavaScript Edition",
+  "scripts": {
+    "start": "npx http-server -p 3000 -a 127.0.0.1",
+    "dev": "npx http-server -p 3000 -a 127.0.0.1"
+  },
+  "keywords": [
+    "ai",
+    "learning",
+    "education",
+    "quiz",
+    "coding",
+    "adaptive"
+  ],
+  "author": "",
+  "license": "MIT"
+}

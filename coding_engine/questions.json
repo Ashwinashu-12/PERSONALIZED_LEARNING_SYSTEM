@@ -1,0 +1,1062 @@
+[
+  {
+    "id": 1,
+    "title": "Reverse a String",
+    "difficulty": "Easy",
+    "description": "Reverse the given string.",
+    "hints": [
+      "Strings can be accessed from the end to the beginning.",
+      "Most languages allow reversing using loops or built-in utilities.",
+      "Consider edge cases like single-character strings."
+    ],
+    "test_cases": [
+      {
+        "input": "hello",
+        "output": "olleh"
+      },
+      {
+        "input": "abc",
+        "output": "cba"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "a",
+        "output": "a"
+      },
+      {
+        "input": "racecar",
+        "output": "racecar"
+      }
+    ],
+    "skills": [
+      "Data Structures"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Sum of Two Numbers",
+    "difficulty": "Easy",
+    "description": "Read two integers and print their sum.",
+    "hints": [
+      "Split the input into two numbers.",
+      "Convert inputs from string to integers before adding.",
+      "Handle negative numbers correctly."
+    ],
+    "test_cases": [
+      {
+        "input": "2 3",
+        "output": "5"
+      },
+      {
+        "input": "10 20",
+        "output": "30"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "-1 1",
+        "output": "0"
+      },
+      {
+        "input": "0 0",
+        "output": "0"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Check Palindrome",
+    "difficulty": "Easy",
+    "description": "Check whether a string is a palindrome.",
+    "hints": [
+      "A palindrome reads the same forward and backward.",
+      "You can compare the string with its reverse.",
+      "Ignore edge cases like one-character strings."
+    ],
+    "test_cases": [
+      {
+        "input": "madam",
+        "output": "Yes"
+      },
+      {
+        "input": "hello",
+        "output": "No"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "racecar",
+        "output": "Yes"
+      },
+      {
+        "input": "ab",
+        "output": "No"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Count Vowels",
+    "difficulty": "Easy",
+    "description": "Count the number of vowels (a, e, i, o, u) in a given string.",
+    "hints": [
+      "Iterate through each character in the string.",
+      "Check if the character is a vowel.",
+      "Remember to handle both uppercase and lowercase."
+    ],
+    "test_cases": [
+      {
+        "input": "hello",
+        "output": "2"
+      },
+      {
+        "input": "programming",
+        "output": "3"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "aeiou",
+        "output": "5"
+      },
+      {
+        "input": "xyz",
+        "output": "0"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Even or Odd",
+    "difficulty": "Easy",
+    "description": "Check if a given number is even or odd.",
+    "hints": [
+      "Use the modulo operator (%).",
+      "If number % 2 == 0, it's even.",
+      "Otherwise, it's odd."
+    ],
+    "test_cases": [
+      {
+        "input": "4",
+        "output": "Even"
+      },
+      {
+        "input": "7",
+        "output": "Odd"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "0",
+        "output": "Even"
+      },
+      {
+        "input": "1",
+        "output": "Odd"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Find Minimum",
+    "difficulty": "Easy",
+    "description": "Find the minimum number in a list of integers.",
+    "hints": [
+      "Split the input into a list of numbers.",
+      "Initialize minimum with the first element.",
+      "Compare each element to find the smallest."
+    ],
+    "test_cases": [
+      {
+        "input": "5 2 8 1 9",
+        "output": "1"
+      },
+      {
+        "input": "10 20 5",
+        "output": "5"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "-5 -2 -10",
+        "output": "-10"
+      },
+      {
+        "input": "100",
+        "output": "100"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Count Words",
+    "difficulty": "Easy",
+    "description": "Count the number of words in a given sentence.",
+    "hints": [
+      "Words are separated by spaces.",
+      "Use the split() method.",
+      "Handle multiple spaces correctly."
+    ],
+    "test_cases": [
+      {
+        "input": "hello world",
+        "output": "2"
+      },
+      {
+        "input": "I love programming",
+        "output": "3"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "one",
+        "output": "1"
+      },
+      {
+        "input": "a b c d e",
+        "output": "5"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Sum of List",
+    "difficulty": "Easy",
+    "description": "Calculate the sum of all numbers in a list.",
+    "hints": [
+      "Split the input into numbers.",
+      "Use a loop to add all numbers.",
+      "Or use the built-in sum() function."
+    ],
+    "test_cases": [
+      {
+        "input": "1 2 3 4 5",
+        "output": "15"
+      },
+      {
+        "input": "10 20 30",
+        "output": "60"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "0 0 0",
+        "output": "0"
+      },
+      {
+        "input": "-5 5",
+        "output": "0"
+      }
+    ],
+    "skills": [
+      "Data Structures"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Check Prime",
+    "difficulty": "Easy",
+    "description": "Check if a given number is prime.",
+    "hints": [
+      "A prime number is only divisible by 1 and itself.",
+      "Check divisibility from 2 to sqrt(n).",
+      "Numbers less than 2 are not prime."
+    ],
+    "test_cases": [
+      {
+        "input": "7",
+        "output": "Prime"
+      },
+      {
+        "input": "10",
+        "output": "Not Prime"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "2",
+        "output": "Prime"
+      },
+      {
+        "input": "1",
+        "output": "Not Prime"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Multiply Two Numbers",
+    "difficulty": "Easy",
+    "description": "Read two integers and print their product.",
+    "hints": [
+      "Split the input into two numbers.",
+      "Convert to integers and multiply.",
+      "Handle negative numbers."
+    ],
+    "test_cases": [
+      {
+        "input": "3 4",
+        "output": "12"
+      },
+      {
+        "input": "5 6",
+        "output": "30"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "0 100",
+        "output": "0"
+      },
+      {
+        "input": "-2 3",
+        "output": "-6"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Find Maximum Element",
+    "difficulty": "Medium",
+    "description": "Find the maximum number in a list of integers.",
+    "hints": [
+      "Split the input into a list of numbers.",
+      "Initialize the maximum with the first element.",
+      "Compare each element to find the largest."
+    ],
+    "test_cases": [
+      {
+        "input": "1 2 3 4 5",
+        "output": "5"
+      },
+      {
+        "input": "10 5 8",
+        "output": "10"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "-1 -5 -3",
+        "output": "-1"
+      },
+      {
+        "input": "100",
+        "output": "100"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Factorial of a Number",
+    "difficulty": "Medium",
+    "description": "Compute factorial of a given number.",
+    "hints": [
+      "Factorial means multiplying numbers from 1 to n.",
+      "Use a loop or recursion.",
+      "Remember that factorial of 0 is 1."
+    ],
+    "test_cases": [
+      {
+        "input": "3",
+        "output": "6"
+      },
+      {
+        "input": "5",
+        "output": "120"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "0",
+        "output": "1"
+      },
+      {
+        "input": "6",
+        "output": "720"
+      }
+    ],
+    "skills": [
+      "Recursion"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Fibonacci Sequence",
+    "difficulty": "Medium",
+    "description": "Print the nth Fibonacci number (0-indexed).",
+    "hints": [
+      "Fibonacci: 0, 1, 1, 2, 3, 5, 8, 13...",
+      "Each number is the sum of the previous two.",
+      "Use iteration or recursion."
+    ],
+    "test_cases": [
+      {
+        "input": "5",
+        "output": "5"
+      },
+      {
+        "input": "7",
+        "output": "13"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "0",
+        "output": "0"
+      },
+      {
+        "input": "10",
+        "output": "55"
+      }
+    ],
+    "skills": [
+      "Recursion"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Remove Duplicates",
+    "difficulty": "Medium",
+    "description": "Remove duplicate numbers from a list and print unique numbers in order.",
+    "hints": [
+      "Use a set to track seen numbers.",
+      "Maintain order by iterating through the list.",
+      "Print space-separated unique numbers."
+    ],
+    "test_cases": [
+      {
+        "input": "1 2 2 3 4 4 5",
+        "output": "1 2 3 4 5"
+      },
+      {
+        "input": "5 5 5 5",
+        "output": "5"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "1 2 3",
+        "output": "1 2 3"
+      },
+      {
+        "input": "9 8 7 8 9",
+        "output": "9 8 7"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Count Frequency",
+    "difficulty": "Medium",
+    "description": "Count the frequency of each character in a string and print the most frequent character.",
+    "hints": [
+      "Use a dictionary to count frequencies.",
+      "Find the character with maximum count.",
+      "If tie, return any one."
+    ],
+    "test_cases": [
+      {
+        "input": "hello",
+        "output": "l"
+      },
+      {
+        "input": "programming",
+        "output": "g"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "aaa",
+        "output": "a"
+      },
+      {
+        "input": "abcabc",
+        "output": "a"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Sort List",
+    "difficulty": "Medium",
+    "description": "Sort a list of integers in ascending order.",
+    "hints": [
+      "Use built-in sort function.",
+      "Or implement bubble sort/selection sort.",
+      "Print space-separated sorted numbers."
+    ],
+    "test_cases": [
+      {
+        "input": "5 2 8 1 9",
+        "output": "1 2 5 8 9"
+      },
+      {
+        "input": "3 1 2",
+        "output": "1 2 3"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "10 5 15",
+        "output": "5 10 15"
+      },
+      {
+        "input": "-5 0 5",
+        "output": "-5 0 5"
+      }
+    ],
+    "skills": [
+      "Time Complexity",
+      "Data Structures"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Binary Search",
+    "difficulty": "Medium",
+    "description": "Implement binary search. Given a sorted list and a target, return the index if found, else -1.",
+    "hints": [
+      "List is already sorted.",
+      "Use two pointers: left and right.",
+      "Compare middle element with target."
+    ],
+    "test_cases": [
+      {
+        "input": "1 2 3 4 5\n3",
+        "output": "2"
+      },
+      {
+        "input": "10 20 30 40\n25",
+        "output": "-1"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "1 3 5 7 9\n1",
+        "output": "0"
+      },
+      {
+        "input": "2 4 6 8\n8",
+        "output": "3"
+      }
+    ],
+    "skills": [
+      "Time Complexity",
+      "Data Structures"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Reverse Words",
+    "difficulty": "Medium",
+    "description": "Reverse the order of words in a sentence.",
+    "hints": [
+      "Split the sentence into words.",
+      "Reverse the list of words.",
+      "Join them back with spaces."
+    ],
+    "test_cases": [
+      {
+        "input": "hello world",
+        "output": "world hello"
+      },
+      {
+        "input": "I love coding",
+        "output": "coding love I"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "one",
+        "output": "one"
+      },
+      {
+        "input": "a b c",
+        "output": "c b a"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "GCD of Two Numbers",
+    "difficulty": "Medium",
+    "description": "Find the Greatest Common Divisor (GCD) of two numbers.",
+    "hints": [
+      "Use Euclidean algorithm.",
+      "GCD(a, b) = GCD(b, a % b).",
+      "Base case: GCD(a, 0) = a."
+    ],
+    "test_cases": [
+      {
+        "input": "12 8",
+        "output": "4"
+      },
+      {
+        "input": "15 25",
+        "output": "5"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "7 13",
+        "output": "1"
+      },
+      {
+        "input": "100 50",
+        "output": "50"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Check Anagram",
+    "difficulty": "Medium",
+    "description": "Check if two strings are anagrams of each other.",
+    "hints": [
+      "Anagrams have the same characters with same frequency.",
+      "Sort both strings and compare.",
+      "Or use character frequency count."
+    ],
+    "test_cases": [
+      {
+        "input": "listen\nsilent",
+        "output": "Yes"
+      },
+      {
+        "input": "hello\nworld",
+        "output": "No"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "abc\ncba",
+        "output": "Yes"
+      },
+      {
+        "input": "aab\nabb",
+        "output": "No"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Longest Common Subsequence",
+    "difficulty": "Hard",
+    "description": "Find the length of the longest common subsequence between two strings.",
+    "hints": [
+      "Use dynamic programming.",
+      "Create a 2D DP table.",
+      "If characters match, add 1 to diagonal value."
+    ],
+    "test_cases": [
+      {
+        "input": "abcde\nace",
+        "output": "3"
+      },
+      {
+        "input": "abc\nabc",
+        "output": "3"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "abc\ndef",
+        "output": "0"
+      },
+      {
+        "input": "aggtab\ngxtxayb",
+        "output": "4"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Merge Sorted Arrays",
+    "difficulty": "Hard",
+    "description": "Merge two sorted arrays into one sorted array.",
+    "hints": [
+      "Use two pointers approach.",
+      "Compare elements from both arrays.",
+      "Add smaller element to result."
+    ],
+    "test_cases": [
+      {
+        "input": "1 3 5\n2 4 6",
+        "output": "1 2 3 4 5 6"
+      },
+      {
+        "input": "1 2\n3 4",
+        "output": "1 2 3 4"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "1\n2",
+        "output": "1 2"
+      },
+      {
+        "input": "5 10 15\n2 8 12",
+        "output": "2 5 8 10 12 15"
+      }
+    ],
+    "skills": [
+      "Time Complexity",
+      "Data Structures"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Knapsack Problem",
+    "difficulty": "Hard",
+    "description": "Solve 0/1 Knapsack: Given weights, values, and capacity, find maximum value.",
+    "hints": [
+      "Use dynamic programming.",
+      "Create DP table of size (n+1) x (capacity+1).",
+      "For each item, decide to include or exclude."
+    ],
+    "test_cases": [
+      {
+        "input": "3 4\n1 2 3\n10 20 30",
+        "output": "50"
+      },
+      {
+        "input": "2 3\n2 1\n12 10",
+        "output": "22"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "1 5\n5\n100",
+        "output": "100"
+      },
+      {
+        "input": "4 7\n1 3 4 5\n1 4 5 7",
+        "output": "9"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Find Median of Two Sorted Arrays",
+    "difficulty": "Hard",
+    "description": "Find the median of two sorted arrays.",
+    "hints": [
+      "Merge both arrays first.",
+      "Find middle element(s).",
+      "If even length, average of two middle elements."
+    ],
+    "test_cases": [
+      {
+        "input": "1 3\n2",
+        "output": "2.0"
+      },
+      {
+        "input": "1 2\n3 4",
+        "output": "2.5"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "1\n2 3",
+        "output": "2.0"
+      },
+      {
+        "input": "1 2 3\n4 5 6",
+        "output": "3.5"
+      }
+    ],
+    "skills": [
+      "Time Complexity",
+      "Data Structures"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Detect Cycle in Array",
+    "difficulty": "Hard",
+    "description": "Detect if there's a cycle in an array using Floyd's algorithm.",
+    "hints": [
+      "Use slow and fast pointers.",
+      "Slow moves 1 step, fast moves 2 steps.",
+      "If they meet, there's a cycle."
+    ],
+    "test_cases": [
+      {
+        "input": "1 2 3 4 2",
+        "output": "Yes"
+      },
+      {
+        "input": "1 2 3 4 5",
+        "output": "No"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "1 1",
+        "output": "Yes"
+      },
+      {
+        "input": "1 2 3",
+        "output": "No"
+      }
+    ],
+    "skills": [
+      "Data Structures"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Longest Palindromic Substring",
+    "difficulty": "Hard",
+    "description": "Find the length of the longest palindromic substring.",
+    "hints": [
+      "Expand around center approach.",
+      "Check for odd and even length palindromes.",
+      "Or use dynamic programming."
+    ],
+    "test_cases": [
+      {
+        "input": "babad",
+        "output": "3"
+      },
+      {
+        "input": "cbbd",
+        "output": "2"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "a",
+        "output": "1"
+      },
+      {
+        "input": "racecar",
+        "output": "7"
+      }
+    ],
+    "skills": [
+      "Data Structures"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Minimum Path Sum",
+    "difficulty": "Hard",
+    "description": "Find minimum path sum from top-left to bottom-right in a grid (can only move right or down).",
+    "hints": [
+      "Use dynamic programming.",
+      "DP[i][j] = grid[i][j] + min(DP[i-1][j], DP[i][j-1]).",
+      "Handle first row and column separately."
+    ],
+    "test_cases": [
+      {
+        "input": "2 2\n1 3\n1 5",
+        "output": "7"
+      },
+      {
+        "input": "3 3\n1 2 3\n4 5 6\n7 8 9",
+        "output": "21"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "1 1\n5",
+        "output": "5"
+      },
+      {
+        "input": "2 3\n1 2 1\n1 1 1",
+        "output": "4"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Word Break Problem",
+    "difficulty": "Hard",
+    "description": "Check if a string can be segmented into words from a dictionary.",
+    "hints": [
+      "Use dynamic programming.",
+      "DP[i] = true if substring[0:i] can be segmented.",
+      "Check all possible splits."
+    ],
+    "test_cases": [
+      {
+        "input": "leetcode\nleet code",
+        "output": "Yes"
+      },
+      {
+        "input": "applepenapple\napple pen",
+        "output": "Yes"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "catsandog\ncats dog sand and cat",
+        "output": "No"
+      },
+      {
+        "input": "cars\ncar cars",
+        "output": "Yes"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Edit Distance",
+    "difficulty": "Hard",
+    "description": "Find minimum edit distance (insert, delete, replace) to convert one string to another.",
+    "hints": [
+      "Use dynamic programming.",
+      "DP[i][j] represents edit distance for first i chars of s1 and first j chars of s2.",
+      "Consider all three operations."
+    ],
+    "test_cases": [
+      {
+        "input": "horse\nros",
+        "output": "3"
+      },
+      {
+        "input": "intention\nexecution",
+        "output": "5"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "abc\nabc",
+        "output": "0"
+      },
+      {
+        "input": "a\nb",
+        "output": "1"
+      }
+    ],
+    "skills": [
+      "Conditionals"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Maximum Subarray Sum",
+    "difficulty": "Hard",
+    "description": "Find the maximum sum of a contiguous subarray (Kadane's Algorithm).",
+    "hints": [
+      "Use Kadane's algorithm.",
+      "Keep track of current sum and maximum sum.",
+      "Reset current sum if it becomes negative."
+    ],
+    "test_cases": [
+      {
+        "input": "-2 1 -3 4 -1 2 1 -5 4",
+        "output": "6"
+      },
+      {
+        "input": "1 2 3 4",
+        "output": "10"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "-1 -2 -3",
+        "output": "-1"
+      },
+      {
+        "input": "5 -3 5",
+        "output": "7"
+      }
+    ],
+    "skills": [
+      "Data Structures"
+    ]
+  },
+  {
+    "id": 100,
+    "title": "Loop Control Mastery",
+    "difficulty": "Medium",
+    "description": "Write a program that demonstrates loop control mastery. Specifically, use a for loop with a break statement to find the first number divisible by 7 in a list of integers.",
+    "hints": [
+      "Use the modulo operator % to check divisibility.",
+      "The break statement exits the loop immediately.",
+      "Return only the first matching number."
+    ],
+    "required_constructs": [
+      "for",
+      "break",
+      "%"
+    ],
+    "skills": [
+      "Loops",
+      "Conditionals"
+    ],
+    "test_cases": [
+      {
+        "input": "1 2 3 7 8 14",
+        "output": "7"
+      },
+      {
+        "input": "10 20 21 30",
+        "output": "21"
+      }
+    ],
+    "hidden_test_cases": [
+      {
+        "input": "1 2 3 4",
+        "output": "None"
+      }
+    ]
+  }
+]

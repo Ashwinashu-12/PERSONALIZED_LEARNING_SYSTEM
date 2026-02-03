@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+
+    <h2>{{ question.title }}</h2>
+
+    <!-- Overall Result -->
+    {% if passed %}
+        <p style="color:#4caf50; font-weight:700;">
+            ✅ All Test Cases Passed
+        </p>
+    {% else %}
+        <p style="color:#f44336; font-weight:700;">
+            ❌ Some Test Cases Failed
+        </p>
+    {% endif %}
+
+    <!-- Hidden test case message -->
+    {% if hidden_failed %}
+        <p style="color:#f44336; margin-top:10px;">
+            ⚠️ Failed on hidden test cases
+        </p>
+    {% elif passed %}
+        <p style="color:#4caf50; margin-top:10px;">
+            🔒 Hidden test cases passed
+        </p>
+    {% endif %}
+
+    <hr style="margin:20px 0;">
+
+    <h3>Visible Test Case Results</h3>
+
+    <ul style="list-style:none; padding:0;">
+        {% for r in results %}
+        <li style="margin-bottom:12px;">
+
+            <div>
+                <b>Input:</b> {{ r.input }} <br>
+                <b>Expected:</b> {{ r.expected }} <br>
+                <b>Output:</b> {{ r.output }}
+            </div>
+
+            <!-- ✔ / ✘ logic -->
+            {% if not passed %}
+                {% if r.ok %}
+                    <span style="color:#4caf50; font-weight:700;">✔ Passed</span>
+                {% else %}
+                    <span style="color:#f44336; font-weight:700;">✘ Failed</span>
+                {% endif %}
+            {% endif %}
+
+        </li>
+        {% endfor %}
+    </ul>
+
+    <hr style="margin:20px 0;">
+
+    <!-- Navigation -->
+    <a href="{{ url_for('coding', level=level) }}" class="btn">
+        Next Question →
+    </a>
+
+    <a href="{{ url_for('home') }}" class="btn secondary" style="margin-left:10px;">
+        Back to Dashboard
+    </a>
+
+</div>
+
+{% endblock %}

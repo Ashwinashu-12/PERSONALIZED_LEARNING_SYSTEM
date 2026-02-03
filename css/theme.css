@@ -1,0 +1,194 @@
+/**
+ * Theme System - Light Mode
+ * AI Learning Platform
+ * 
+ * Light theme color overrides
+ */
+
+/* Light Mode Theme */
+[data-theme="light"] {
+    /* ===== Color Palette - Light Mode ===== */
+    /* Background & Surface */
+    --color-background: hsl(240, 20%, 98%);
+    --color-surface: hsl(240, 18%, 95%);
+    --color-surface-elevated: hsl(240, 16%, 92%);
+    --color-border: hsl(240, 14%, 85%);
+    
+    /* Text Colors */
+    --color-text-primary: hsl(240, 18%, 12%);
+    --color-text-secondary: hsl(240, 12%, 35%);
+    --color-text-tertiary: hsl(240, 10%, 50%);
+    
+    /* Primary Colors - Adjusted for light mode */
+    --color-primary-400: hsl(260, 70%, 50%);
+    --color-primary-500: hsl(260, 75%, 45%);
+    --color-primary-600: hsl(260, 80%, 40%);
+    --color-primary-700: hsl(260, 85%, 35%);
+    --color-primary-800: hsl(260, 90%, 30%);
+    --color-primary-900: hsl(240, 16%, 92%);
+    
+    /* Accent Colors */
+    --color-accent-400: hsl(200, 70%, 45%);
+    --color-accent-500: hsl(200, 75%, 40%);
+    --color-accent-600: hsl(200, 80%, 35%);
+    --color-accent-900: hsl(240, 16%, 92%);
+    
+    /* Success */
+    --color-success-400: hsl(145, 60%, 40%);
+    --color-success-500: hsl(145, 65%, 35%);
+    --color-success-600: hsl(145, 70%, 30%);
+    
+    /* Warning */
+    --color-warning-400: hsl(40, 90%, 45%);
+    --color-warning-500: hsl(40, 95%, 40%);
+    --color-warning-600: hsl(40, 100%, 35%);
+    
+    /* Error */
+    --color-error-400: hsl(0, 75%, 50%);
+    --color-error-500: hsl(0, 80%, 45%);
+    --color-error-600: hsl(0, 85%, 40%);
+    
+    /* ===== Gradients - Light Mode ===== */
+    --gradient-primary: linear-gradient(135deg, var(--color-primary-500) 0%, var(--color-accent-500) 100%);
+    --gradient-primary-hover: linear-gradient(135deg, var(--color-primary-600) 0%, var(--color-accent-600) 100%);
+    --gradient-surface: linear-gradient(135deg, var(--color-surface) 0%, var(--color-surface-elevated) 100%);
+    --gradient-hero: linear-gradient(135deg,
+            hsl(260, 60%, 95%) 0%,
+            hsl(240, 20%, 98%) 50%,
+            hsl(200, 60%, 95%) 100%);
+    
+    /* ===== Glassmorphism - Light Mode ===== */
+    --glass-background: rgba(255, 255, 255, 0.7);
+    --glass-background-hover: rgba(255, 255, 255, 0.85);
+    --glass-border: rgba(0, 0, 0, 0.1);
+    --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+    
+    /* ===== Shadows - Light Mode ===== */
+    --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-sm: 0 2px 4px 0 rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 4px 8px 0 rgba(0, 0, 0, 0.12);
+    --shadow-lg: 0 8px 16px 0 rgba(0, 0, 0, 0.15);
+    --shadow-xl: 0 16px 32px 0 rgba(0, 0, 0, 0.18);
+    --shadow-2xl: 0 24px 48px 0 rgba(0, 0, 0, 0.22);
+    --shadow-glow-primary: 0 0 20px rgba(124, 58, 237, 0.3);
+    --shadow-glow-accent: 0 0 20px rgba(59, 130, 246, 0.3);
+    --shadow-glow-success: 0 0 20px rgba(34, 197, 94, 0.3);
+}
+
+/* Smooth theme transition */
+html {
+    transition: background-color var(--transition-base),
+                color var(--transition-base);
+}
+
+body {
+    transition: background-color var(--transition-base),
+                color var(--transition-base);
+}
+
+.card,
+.nav-container,
+.btn,
+.stats-card,
+.badge {
+    transition: background-color var(--transition-base),
+                border-color var(--transition-base),
+                color var(--transition-base),
+                box-shadow var(--transition-base);
+}
+
+/* Theme Toggle Button Styles */
+.theme-toggle {
+    position: relative;
+    width: 60px;
+    height: 30px;
+    background: var(--color-neutral-700);
+    border-radius: var(--radius-full);
+    border: 2px solid var(--color-border);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    display: flex;
+    align-items: center;
+    padding: 0 4px;
+}
+
+.theme-toggle:hover {
+    background: var(--color-neutral-600);
+}
+
+.theme-toggle-slider {
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    background: var(--gradient-primary);
+    border-radius: 50%;
+    transition: transform var(--transition-base);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-md);
+}
+
+.theme-toggle-slider i {
+    width: 14px;
+    height: 14px;
+    color: white;
+}
+
+[data-theme="light"] .theme-toggle {
+    background: var(--color-neutral-200);
+}
+
+[data-theme="light"] .theme-toggle:hover {
+    background: var(--color-neutral-300);
+}
+
+[data-theme="light"] .theme-toggle-slider {
+    transform: translateX(30px);
+}
+
+/* Light mode specific adjustments */
+[data-theme="light"] .nav-container {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--color-border);
+}
+
+[data-theme="light"] .card {
+    background: white;
+    border: 1px solid var(--color-border);
+}
+
+[data-theme="light"] .stats-card {
+    background: white;
+    border: 1px solid var(--color-border);
+}
+
+[data-theme="light"] .btn-primary {
+    background: var(--gradient-primary);
+    color: white;
+}
+
+[data-theme="light"] .btn-ghost {
+    background: transparent;
+    color: var(--color-text-primary);
+}
+
+[data-theme="light"] .btn-ghost:hover {
+    background: var(--color-surface);
+}
+
+[data-theme="light"] .progress-container {
+    background: var(--color-surface);
+}
+
+[data-theme="light"] code,
+[data-theme="light"] pre {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+}
+
+/* Monaco Editor theme adjustment */
+[data-theme="light"] .monaco-editor {
+    --vscode-editor-background: #ffffff;
+}

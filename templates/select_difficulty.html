@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select Difficulty</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+{% include "navbar.html" %}
+
+<div class="container">
+    <h2>Select Quiz Difficulty</h2>
+
+    <form method="get" action="/quiz">
+        <button name="level" value="easy">Easy</button><br><br>
+        <button name="level" value="medium">Medium</button><br><br>
+        <button name="level" value="hard">Hard</button>
+    </form>
+</div>
+
+</body>
+</html>

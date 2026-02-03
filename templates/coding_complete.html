@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Coding Completed{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>🎉 Coding Completed!</h2>
+    <p>You have finished all <b>{{ level|capitalize }}</b> coding questions.</p>
+
+    <a class="btn primary" href="/">Go to Dashboard</a>
+</div>
+{% endblock %}

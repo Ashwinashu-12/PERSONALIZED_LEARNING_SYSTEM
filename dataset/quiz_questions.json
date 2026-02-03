@@ -1,0 +1,2276 @@
+{
+  "easy": [
+    {
+      "id": 1,
+      "question": "What is the output of print(2 + 3)?",
+      "options": [
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": "5",
+      "topic": "Basics",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Which keyword is used to define a function in Python?",
+      "options": [
+        "func",
+        "def",
+        "function"
+      ],
+      "answer": "def",
+      "topic": "Basics",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 3,
+      "question": "What is the correct file extension for Python files?",
+      "options": [
+        ".pt",
+        ".py",
+        ".pyt"
+      ],
+      "answer": ".py",
+      "topic": "Basics",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Which of these is a Python data type?",
+      "options": [
+        "int",
+        "integer",
+        "number"
+      ],
+      "answer": "int",
+      "topic": "Basics",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 5,
+      "question": "How do you create a comment in Python?",
+      "options": [
+        "//",
+        "#",
+        "/*"
+      ],
+      "answer": "#",
+      "topic": "Basics",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 6,
+      "question": "What is the output of print(10 // 3)?",
+      "options": [
+        "3",
+        "3.33",
+        "4"
+      ],
+      "answer": "3",
+      "topic": "Basics",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 7,
+      "question": "Which keyword is used to create a loop in Python?",
+      "options": [
+        "loop",
+        "for",
+        "repeat"
+      ],
+      "answer": "for",
+      "topic": "Basics",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 8,
+      "question": "What does len() function do?",
+      "options": [
+        "Returns length",
+        "Returns type",
+        "Returns value"
+      ],
+      "answer": "Returns length",
+      "topic": "Basics",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 9,
+      "question": "Which symbol is used for string concatenation?",
+      "options": [
+        "+",
+        "&",
+        "*"
+      ],
+      "answer": "+",
+      "topic": "Basics",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 10,
+      "question": "What is the output of print(type(5))?",
+      "options": [
+        "<class 'int'>",
+        "<class 'float'>",
+        "<class 'number'>"
+      ],
+      "answer": "<class 'int'>",
+      "topic": "Basics",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 11,
+      "question": "Which method converts a string to lowercase?",
+      "options": [
+        "lower()",
+        "lowercase()",
+        "toLower()"
+      ],
+      "answer": "lower()",
+      "topic": "Strings",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 12,
+      "question": "What is the output of print('Hello'[0])?",
+      "options": [
+        "H",
+        "e",
+        "Hello"
+      ],
+      "answer": "H",
+      "topic": "Strings",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 13,
+      "question": "Which keyword is used for conditional statements?",
+      "options": [
+        "if",
+        "when",
+        "check"
+      ],
+      "answer": "if",
+      "topic": "Control Flow",
+      "skills": [
+        "Loops",
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 14,
+      "question": "What does the break statement do?",
+      "options": [
+        "Exits loop",
+        "Skips iteration",
+        "Pauses loop"
+      ],
+      "answer": "Exits loop",
+      "topic": "Control Flow",
+      "skills": [
+        "Loops",
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 15,
+      "question": "Which operator checks equality in Python?",
+      "options": [
+        "=",
+        "==",
+        "==="
+      ],
+      "answer": "==",
+      "topic": "Operators",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 16,
+      "question": "What is the output of print(5 > 3)?",
+      "options": [
+        "True",
+        "False",
+        "1"
+      ],
+      "answer": "True",
+      "topic": "Operators",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 17,
+      "question": "Which keyword is used to import modules?",
+      "options": [
+        "include",
+        "import",
+        "require"
+      ],
+      "answer": "import",
+      "topic": "Modules",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 18,
+      "question": "What is a list in Python?",
+      "options": [
+        "Ordered collection",
+        "Unordered collection",
+        "Single value"
+      ],
+      "answer": "Ordered collection",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 19,
+      "question": "How do you create an empty list?",
+      "options": [
+        "[]",
+        "{}",
+        "()"
+      ],
+      "answer": "[]",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 20,
+      "question": "Which method adds an element to a list?",
+      "options": [
+        "add()",
+        "append()",
+        "insert()"
+      ],
+      "answer": "append()",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 21,
+      "question": "What is a tuple in Python?",
+      "options": [
+        "Immutable list",
+        "Mutable list",
+        "Dictionary"
+      ],
+      "answer": "Immutable list",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 22,
+      "question": "How do you create a dictionary?",
+      "options": [
+        "{}",
+        "[]",
+        "()"
+      ],
+      "answer": "{}",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 23,
+      "question": "What is the output of print(bool(0))?",
+      "options": [
+        "True",
+        "False",
+        "0"
+      ],
+      "answer": "False",
+      "topic": "Basics",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 24,
+      "question": "Which keyword is used to handle exceptions?",
+      "options": [
+        "try",
+        "catch",
+        "handle"
+      ],
+      "answer": "try",
+      "topic": "Exception Handling",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 25,
+      "question": "What does the continue statement do?",
+      "options": [
+        "Exits loop",
+        "Skips iteration",
+        "Pauses loop"
+      ],
+      "answer": "Skips iteration",
+      "topic": "Control Flow",
+      "skills": [
+        "Loops",
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 26,
+      "question": "Which function reads input from user?",
+      "options": [
+        "input()",
+        "read()",
+        "get()"
+      ],
+      "answer": "input()",
+      "topic": "Input/Output",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 27,
+      "question": "What is the output of print(3 * 'A')?",
+      "options": [
+        "AAA",
+        "3A",
+        "A3"
+      ],
+      "answer": "AAA",
+      "topic": "Strings",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 28,
+      "question": "Which method removes whitespace from string?",
+      "options": [
+        "trim()",
+        "strip()",
+        "remove()"
+      ],
+      "answer": "strip()",
+      "topic": "Strings",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 29,
+      "question": "What is the output of print(10 % 3)?",
+      "options": [
+        "1",
+        "3",
+        "0"
+      ],
+      "answer": "1",
+      "topic": "Operators",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 30,
+      "question": "Which keyword is used to define a class?",
+      "options": [
+        "class",
+        "Class",
+        "object"
+      ],
+      "answer": "class",
+      "topic": "OOP",
+      "skills": [
+        "OOP"
+      ]
+    },
+    {
+      "id": 31,
+      "question": "What is the output of print(2 ** 3)?",
+      "options": [
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": "8",
+      "topic": "Operators",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 32,
+      "question": "Which keyword is used to return a value?",
+      "options": [
+        "return",
+        "give",
+        "send"
+      ],
+      "answer": "return",
+      "topic": "Functions",
+      "skills": [
+        "Loops",
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 33,
+      "question": "What is None in Python?",
+      "options": [
+        "Null value",
+        "Zero",
+        "Empty string"
+      ],
+      "answer": "Null value",
+      "topic": "Basics",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 34,
+      "question": "Which method converts string to integer?",
+      "options": [
+        "int()",
+        "toInt()",
+        "integer()"
+      ],
+      "answer": "int()",
+      "topic": "Type Conversion",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 35,
+      "question": "What is the output of print(not True)?",
+      "options": [
+        "True",
+        "False",
+        "None"
+      ],
+      "answer": "False",
+      "topic": "Operators",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 36,
+      "question": "Which keyword is used for else-if condition?",
+      "options": [
+        "elif",
+        "elseif",
+        "else if"
+      ],
+      "answer": "elif",
+      "topic": "Control Flow",
+      "skills": [
+        "Loops",
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 37,
+      "question": "What does the pass statement do?",
+      "options": [
+        "Does nothing",
+        "Exits function",
+        "Skips line"
+      ],
+      "answer": "Does nothing",
+      "topic": "Control Flow",
+      "skills": [
+        "Loops",
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 38,
+      "question": "Which operator is used for logical AND?",
+      "options": [
+        "and",
+        "&&",
+        "&"
+      ],
+      "answer": "and",
+      "topic": "Operators",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 39,
+      "question": "What is the output of print(len('Hello'))?",
+      "options": [
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": "5",
+      "topic": "Strings",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 40,
+      "question": "Which method splits a string?",
+      "options": [
+        "split()",
+        "divide()",
+        "separate()"
+      ],
+      "answer": "split()",
+      "topic": "Strings",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 41,
+      "question": "What is the output of print(5 == 5.0)?",
+      "options": [
+        "True",
+        "False",
+        "Error"
+      ],
+      "answer": "True",
+      "topic": "Operators",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 42,
+      "question": "Which keyword is used to delete a variable?",
+      "options": [
+        "delete",
+        "del",
+        "remove"
+      ],
+      "answer": "del",
+      "topic": "Basics",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 43,
+      "question": "What is the output of print(bool([]))?",
+      "options": [
+        "True",
+        "False",
+        "None"
+      ],
+      "answer": "False",
+      "topic": "Basics",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 44,
+      "question": "Which method joins list elements?",
+      "options": [
+        "join()",
+        "concat()",
+        "merge()"
+      ],
+      "answer": "join()",
+      "topic": "Strings",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 45,
+      "question": "What is the output of print(abs(-5))?",
+      "options": [
+        "5",
+        "-5",
+        "0"
+      ],
+      "answer": "5",
+      "topic": "Built-in Functions",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 46,
+      "question": "Which keyword is used to check membership?",
+      "options": [
+        "in",
+        "contains",
+        "has"
+      ],
+      "answer": "in",
+      "topic": "Operators",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 47,
+      "question": "What is the output of print(max(1, 5, 3))?",
+      "options": [
+        "1",
+        "3",
+        "5"
+      ],
+      "answer": "5",
+      "topic": "Built-in Functions",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 48,
+      "question": "Which method converts to string?",
+      "options": [
+        "str()",
+        "toString()",
+        "string()"
+      ],
+      "answer": "str()",
+      "topic": "Type Conversion",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 49,
+      "question": "What is the output of print(round(3.7))?",
+      "options": [
+        "3",
+        "4",
+        "3.7"
+      ],
+      "answer": "4",
+      "topic": "Built-in Functions",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 50,
+      "question": "Which keyword is used to create a set?",
+      "options": [
+        "set()",
+        "Set()",
+        "{}"
+      ],
+      "answer": "set()",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 51,
+      "question": "What is the output of print(sum([1, 2, 3]))?",
+      "options": [
+        "6",
+        "123",
+        "[1, 2, 3]"
+      ],
+      "answer": "6",
+      "topic": "Built-in Functions",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 52,
+      "question": "Which operator is used for logical OR?",
+      "options": [
+        "or",
+        "||",
+        "|"
+      ],
+      "answer": "or",
+      "topic": "Operators",
+      "skills": [
+        "Conditionals"
+      ]
+    }
+  ],
+  "medium": [
+    {
+      "id": 53,
+      "question": "Which data structure uses FIFO?",
+      "options": [
+        "Stack",
+        "Queue",
+        "Tree"
+      ],
+      "answer": "Queue",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 54,
+      "question": "What is the time complexity of binary search?",
+      "options": [
+        "O(n)",
+        "O(log n)",
+        "O(n log n)"
+      ],
+      "answer": "O(log n)",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 55,
+      "question": "What is a lambda function?",
+      "options": [
+        "Anonymous function",
+        "Named function",
+        "Class method"
+      ],
+      "answer": "Anonymous function",
+      "topic": "Functions",
+      "skills": [
+        "Loops",
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 56,
+      "question": "Which method creates a shallow copy of a list?",
+      "options": [
+        "copy()",
+        "clone()",
+        "duplicate()"
+      ],
+      "answer": "copy()",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 57,
+      "question": "What is list comprehension?",
+      "options": [
+        "Concise way to create lists",
+        "List method",
+        "Loop type"
+      ],
+      "answer": "Concise way to create lists",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 58,
+      "question": "What is the time complexity of accessing an element in a list?",
+      "options": [
+        "O(1)",
+        "O(n)",
+        "O(log n)"
+      ],
+      "answer": "O(1)",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 59,
+      "question": "Which decorator is used to define a static method?",
+      "options": [
+        "@staticmethod",
+        "@static",
+        "@classmethod"
+      ],
+      "answer": "@staticmethod",
+      "topic": "OOP",
+      "skills": [
+        "OOP"
+      ]
+    },
+    {
+      "id": 60,
+      "question": "What is the difference between == and is?",
+      "options": [
+        "Value vs Identity",
+        "Type vs Value",
+        "Same thing"
+      ],
+      "answer": "Value vs Identity",
+      "topic": "Operators",
+      "skills": [
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 61,
+      "question": "What is a generator in Python?",
+      "options": [
+        "Iterator function",
+        "List creator",
+        "Class type"
+      ],
+      "answer": "Iterator function",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 62,
+      "question": "Which keyword is used to create a generator?",
+      "options": [
+        "yield",
+        "return",
+        "generate"
+      ],
+      "answer": "yield",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 63,
+      "question": "What is the time complexity of insertion in a hash table?",
+      "options": [
+        "O(1) average",
+        "O(n)",
+        "O(log n)"
+      ],
+      "answer": "O(1) average",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 64,
+      "question": "What is method overriding?",
+      "options": [
+        "Redefining parent method",
+        "Multiple methods",
+        "Method deletion"
+      ],
+      "answer": "Redefining parent method",
+      "topic": "OOP",
+      "skills": [
+        "OOP"
+      ]
+    },
+    {
+      "id": 65,
+      "question": "Which module is used for regular expressions?",
+      "options": [
+        "re",
+        "regex",
+        "regexp"
+      ],
+      "answer": "re",
+      "topic": "Modules",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 66,
+      "question": "What is the purpose of __init__ method?",
+      "options": [
+        "Constructor",
+        "Destructor",
+        "Static method"
+      ],
+      "answer": "Constructor",
+      "topic": "OOP",
+      "skills": [
+        "OOP"
+      ]
+    },
+    {
+      "id": 67,
+      "question": "What is a closure in Python?",
+      "options": [
+        "Function with enclosed variables",
+        "Class method",
+        "Loop type"
+      ],
+      "answer": "Function with enclosed variables",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 68,
+      "question": "Which data structure uses LIFO?",
+      "options": [
+        "Stack",
+        "Queue",
+        "Deque"
+      ],
+      "answer": "Stack",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 69,
+      "question": "What is the time complexity of merge sort?",
+      "options": [
+        "O(n log n)",
+        "O(n^2)",
+        "O(n)"
+      ],
+      "answer": "O(n log n)",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 70,
+      "question": "What is multiple inheritance?",
+      "options": [
+        "Inheriting from multiple classes",
+        "Multiple objects",
+        "Multiple methods"
+      ],
+      "answer": "Inheriting from multiple classes",
+      "topic": "OOP",
+      "skills": [
+        "OOP"
+      ]
+    },
+    {
+      "id": 71,
+      "question": "Which method is called when object is deleted?",
+      "options": [
+        "__del__",
+        "__delete__",
+        "__remove__"
+      ],
+      "answer": "__del__",
+      "topic": "OOP",
+      "skills": [
+        "OOP"
+      ]
+    },
+    {
+      "id": 72,
+      "question": "What is the purpose of *args?",
+      "options": [
+        "Variable arguments",
+        "Keyword arguments",
+        "Default arguments"
+      ],
+      "answer": "Variable arguments",
+      "topic": "Functions",
+      "skills": [
+        "Loops",
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 73,
+      "question": "What is the purpose of **kwargs?",
+      "options": [
+        "Keyword arguments",
+        "Variable arguments",
+        "Default arguments"
+      ],
+      "answer": "Keyword arguments",
+      "topic": "Functions",
+      "skills": [
+        "Loops",
+        "Conditionals"
+      ]
+    },
+    {
+      "id": 74,
+      "question": "Which method converts dictionary to list of tuples?",
+      "options": [
+        "items()",
+        "toList()",
+        "convert()"
+      ],
+      "answer": "items()",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 75,
+      "question": "What is the time complexity of quicksort average case?",
+      "options": [
+        "O(n log n)",
+        "O(n^2)",
+        "O(n)"
+      ],
+      "answer": "O(n log n)",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 76,
+      "question": "What is encapsulation?",
+      "options": [
+        "Data hiding",
+        "Data sharing",
+        "Data deletion"
+      ],
+      "answer": "Data hiding",
+      "topic": "OOP",
+      "skills": [
+        "OOP"
+      ]
+    },
+    {
+      "id": 77,
+      "question": "Which module is used for JSON operations?",
+      "options": [
+        "json",
+        "jsonlib",
+        "jsonparser"
+      ],
+      "answer": "json",
+      "topic": "Modules",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 78,
+      "question": "What is a decorator?",
+      "options": [
+        "Function modifier",
+        "Class type",
+        "Variable type"
+      ],
+      "answer": "Function modifier",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 79,
+      "question": "What is the time complexity of bubble sort?",
+      "options": [
+        "O(n^2)",
+        "O(n log n)",
+        "O(n)"
+      ],
+      "answer": "O(n^2)",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 80,
+      "question": "Which method returns dictionary keys?",
+      "options": [
+        "keys()",
+        "getKeys()",
+        "allKeys()"
+      ],
+      "answer": "keys()",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 81,
+      "question": "What is polymorphism?",
+      "options": [
+        "Multiple forms",
+        "Single form",
+        "No form"
+      ],
+      "answer": "Multiple forms",
+      "topic": "OOP",
+      "skills": [
+        "OOP"
+      ]
+    },
+    {
+      "id": 82,
+      "question": "Which function creates a range of numbers?",
+      "options": [
+        "range()",
+        "seq()",
+        "numbers()"
+      ],
+      "answer": "range()",
+      "topic": "Built-in Functions",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 83,
+      "question": "What is the time complexity of linear search?",
+      "options": [
+        "O(n)",
+        "O(log n)",
+        "O(1)"
+      ],
+      "answer": "O(n)",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 84,
+      "question": "Which method sorts a list in place?",
+      "options": [
+        "sort()",
+        "sorted()",
+        "order()"
+      ],
+      "answer": "sort()",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 85,
+      "question": "What is a binary tree?",
+      "options": [
+        "Tree with max 2 children",
+        "Tree with 2 nodes",
+        "Linear structure"
+      ],
+      "answer": "Tree with max 2 children",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 86,
+      "question": "Which module is used for date and time?",
+      "options": [
+        "datetime",
+        "time",
+        "date"
+      ],
+      "answer": "datetime",
+      "topic": "Modules",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 87,
+      "question": "What is the purpose of self parameter?",
+      "options": [
+        "Reference to instance",
+        "Class reference",
+        "Module reference"
+      ],
+      "answer": "Reference to instance",
+      "topic": "OOP",
+      "skills": [
+        "OOP"
+      ]
+    },
+    {
+      "id": 88,
+      "question": "What is a linked list?",
+      "options": [
+        "Sequential nodes",
+        "Random access",
+        "Fixed size"
+      ],
+      "answer": "Sequential nodes",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 89,
+      "question": "Which method reverses a list?",
+      "options": [
+        "reverse()",
+        "reversed()",
+        "invert()"
+      ],
+      "answer": "reverse()",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 90,
+      "question": "What is abstraction?",
+      "options": [
+        "Hiding complexity",
+        "Showing details",
+        "Data type"
+      ],
+      "answer": "Hiding complexity",
+      "topic": "OOP",
+      "skills": [
+        "OOP"
+      ]
+    },
+    {
+      "id": 91,
+      "question": "Which function filters a sequence?",
+      "options": [
+        "filter()",
+        "select()",
+        "choose()"
+      ],
+      "answer": "filter()",
+      "topic": "Built-in Functions",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 92,
+      "question": "What is the time complexity of insertion sort?",
+      "options": [
+        "O(n^2)",
+        "O(n log n)",
+        "O(n)"
+      ],
+      "answer": "O(n^2)",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 93,
+      "question": "Which method removes and returns last element?",
+      "options": [
+        "pop()",
+        "remove()",
+        "delete()"
+      ],
+      "answer": "pop()",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 94,
+      "question": "What is a hash table?",
+      "options": [
+        "Key-value store",
+        "Linear list",
+        "Tree structure"
+      ],
+      "answer": "Key-value store",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 95,
+      "question": "Which function applies function to all items?",
+      "options": [
+        "map()",
+        "apply()",
+        "foreach()"
+      ],
+      "answer": "map()",
+      "topic": "Built-in Functions",
+      "skills": [
+        "Debugging"
+      ]
+    },
+    {
+      "id": 96,
+      "question": "What is a graph in DSA?",
+      "options": [
+        "Nodes and edges",
+        "Linear structure",
+        "Tree type"
+      ],
+      "answer": "Nodes and edges",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 97,
+      "question": "Which method counts occurrences in list?",
+      "options": [
+        "count()",
+        "frequency()",
+        "occurrences()"
+      ],
+      "answer": "count()",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 98,
+      "question": "What is DFS?",
+      "options": [
+        "Depth First Search",
+        "Data First Search",
+        "Direct First Search"
+      ],
+      "answer": "Depth First Search",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 99,
+      "question": "Which method finds index of element?",
+      "options": [
+        "index()",
+        "find()",
+        "search()"
+      ],
+      "answer": "index()",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 100,
+      "question": "What is BFS?",
+      "options": [
+        "Breadth First Search",
+        "Best First Search",
+        "Binary First Search"
+      ],
+      "answer": "Breadth First Search",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 101,
+      "question": "Which decorator makes a method a class method?",
+      "options": [
+        "@classmethod",
+        "@class",
+        "@method"
+      ],
+      "answer": "@classmethod",
+      "topic": "OOP",
+      "skills": [
+        "OOP"
+      ]
+    },
+    {
+      "id": 102,
+      "question": "What is a heap?",
+      "options": [
+        "Complete binary tree",
+        "Linear list",
+        "Graph type"
+      ],
+      "answer": "Complete binary tree",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 103,
+      "question": "Which method extends a list?",
+      "options": [
+        "extend()",
+        "add()",
+        "concat()"
+      ],
+      "answer": "extend()",
+      "topic": "Data Structures",
+      "skills": [
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 104,
+      "question": "What is dynamic programming?",
+      "options": [
+        "Optimization technique",
+        "Loop type",
+        "Class method"
+      ],
+      "answer": "Optimization technique",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    }
+  ],
+  "hard": [
+    {
+      "id": 105,
+      "question": "Which algorithm is used in quicksort?",
+      "options": [
+        "Greedy",
+        "Divide and Conquer",
+        "Dynamic Programming"
+      ],
+      "answer": "Divide and Conquer",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 106,
+      "question": "What is the space complexity of merge sort?",
+      "options": [
+        "O(n)",
+        "O(log n)",
+        "O(1)"
+      ],
+      "answer": "O(n)",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 107,
+      "question": "What is a metaclass in Python?",
+      "options": [
+        "Class of a class",
+        "Parent class",
+        "Abstract class"
+      ],
+      "answer": "Class of a class",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 108,
+      "question": "What is the time complexity of Dijkstra's algorithm?",
+      "options": [
+        "O((V+E) log V)",
+        "O(V^2)",
+        "O(E log V)"
+      ],
+      "answer": "O((V+E) log V)",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 109,
+      "question": "What is the GIL in Python?",
+      "options": [
+        "Global Interpreter Lock",
+        "General Interface Lock",
+        "Global Import Lock"
+      ],
+      "answer": "Global Interpreter Lock",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 110,
+      "question": "What is the time complexity of building a heap?",
+      "options": [
+        "O(n)",
+        "O(n log n)",
+        "O(log n)"
+      ],
+      "answer": "O(n)",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 111,
+      "question": "What is memoization?",
+      "options": [
+        "Caching results",
+        "Memory allocation",
+        "Data deletion"
+      ],
+      "answer": "Caching results",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 112,
+      "question": "What is the worst case of quicksort?",
+      "options": [
+        "O(n^2)",
+        "O(n log n)",
+        "O(n)"
+      ],
+      "answer": "O(n^2)",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 113,
+      "question": "What is a Trie?",
+      "options": [
+        "Prefix tree",
+        "Binary tree",
+        "Hash table"
+      ],
+      "answer": "Prefix tree",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 114,
+      "question": "What is the purpose of __slots__?",
+      "options": [
+        "Memory optimization",
+        "Method definition",
+        "Inheritance"
+      ],
+      "answer": "Memory optimization",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 115,
+      "question": "What is a B-tree?",
+      "options": [
+        "Self-balancing tree",
+        "Binary tree",
+        "Unbalanced tree"
+      ],
+      "answer": "Self-balancing tree",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 116,
+      "question": "What is the time complexity of AVL tree operations?",
+      "options": [
+        "O(log n)",
+        "O(n)",
+        "O(1)"
+      ],
+      "answer": "O(log n)",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 117,
+      "question": "What is a coroutine?",
+      "options": [
+        "Pausable function",
+        "Thread type",
+        "Process type"
+      ],
+      "answer": "Pausable function",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 118,
+      "question": "What is the Bellman-Ford algorithm used for?",
+      "options": [
+        "Shortest path with negative weights",
+        "Minimum spanning tree",
+        "Topological sort"
+      ],
+      "answer": "Shortest path with negative weights",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 119,
+      "question": "What is a context manager?",
+      "options": [
+        "Resource management protocol",
+        "Class type",
+        "Module type"
+      ],
+      "answer": "Resource management protocol",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 120,
+      "question": "What is the time complexity of Floyd-Warshall?",
+      "options": [
+        "O(V^3)",
+        "O(V^2)",
+        "O(V log V)"
+      ],
+      "answer": "O(V^3)",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 121,
+      "question": "What is a Red-Black tree?",
+      "options": [
+        "Self-balancing BST",
+        "Binary tree",
+        "Hash table"
+      ],
+      "answer": "Self-balancing BST",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 122,
+      "question": "What is the purpose of __new__ method?",
+      "options": [
+        "Object creation",
+        "Object initialization",
+        "Object deletion"
+      ],
+      "answer": "Object creation",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 123,
+      "question": "What is a Segment Tree?",
+      "options": [
+        "Range query structure",
+        "Binary tree",
+        "Linear structure"
+      ],
+      "answer": "Range query structure",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 124,
+      "question": "What is the time complexity of Kruskal's algorithm?",
+      "options": [
+        "O(E log E)",
+        "O(V^2)",
+        "O(E log V)"
+      ],
+      "answer": "O(E log E)",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 125,
+      "question": "What is a descriptor in Python?",
+      "options": [
+        "Attribute access protocol",
+        "Class type",
+        "Function type"
+      ],
+      "answer": "Attribute access protocol",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 126,
+      "question": "What is a Fenwick Tree?",
+      "options": [
+        "Binary Indexed Tree",
+        "Binary Search Tree",
+        "Balanced Tree"
+      ],
+      "answer": "Binary Indexed Tree",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 127,
+      "question": "What is the purpose of asyncio?",
+      "options": [
+        "Asynchronous programming",
+        "Threading",
+        "Multiprocessing"
+      ],
+      "answer": "Asynchronous programming",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 128,
+      "question": "What is a Disjoint Set Union?",
+      "options": [
+        "Union-Find structure",
+        "Tree type",
+        "Graph type"
+      ],
+      "answer": "Union-Find structure",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 129,
+      "question": "What is the time complexity of Prim's algorithm?",
+      "options": [
+        "O(E log V)",
+        "O(V^2)",
+        "O(E + V)"
+      ],
+      "answer": "O(E log V)",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 130,
+      "question": "What is monkey patching?",
+      "options": [
+        "Runtime modification",
+        "Compile-time modification",
+        "Static modification"
+      ],
+      "answer": "Runtime modification",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 131,
+      "question": "What is a Suffix Array?",
+      "options": [
+        "Sorted suffixes",
+        "Prefix array",
+        "Hash array"
+      ],
+      "answer": "Sorted suffixes",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 132,
+      "question": "What is the purpose of __getattr__?",
+      "options": [
+        "Handle missing attributes",
+        "Get all attributes",
+        "Set attributes"
+      ],
+      "answer": "Handle missing attributes",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 133,
+      "question": "What is a Bloom Filter?",
+      "options": [
+        "Probabilistic data structure",
+        "Exact data structure",
+        "Tree structure"
+      ],
+      "answer": "Probabilistic data structure",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 134,
+      "question": "What is the time complexity of Topological Sort?",
+      "options": [
+        "O(V + E)",
+        "O(V^2)",
+        "O(E log V)"
+      ],
+      "answer": "O(V + E)",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 135,
+      "question": "What is the purpose of __call__?",
+      "options": [
+        "Make object callable",
+        "Initialize object",
+        "Delete object"
+      ],
+      "answer": "Make object callable",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 136,
+      "question": "What is a Skip List?",
+      "options": [
+        "Probabilistic list",
+        "Linked list",
+        "Array list"
+      ],
+      "answer": "Probabilistic list",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 137,
+      "question": "What is the Knapsack problem?",
+      "options": [
+        "Optimization problem",
+        "Search problem",
+        "Sort problem"
+      ],
+      "answer": "Optimization problem",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 138,
+      "question": "What is the purpose of weakref?",
+      "options": [
+        "Weak references",
+        "Strong references",
+        "No references"
+      ],
+      "answer": "Weak references",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 139,
+      "question": "What is a Splay Tree?",
+      "options": [
+        "Self-adjusting BST",
+        "Balanced BST",
+        "Unbalanced tree"
+      ],
+      "answer": "Self-adjusting BST",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 140,
+      "question": "What is the A* algorithm?",
+      "options": [
+        "Heuristic search",
+        "Blind search",
+        "Random search"
+      ],
+      "answer": "Heuristic search",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 141,
+      "question": "What is the purpose of __enter__ and __exit__?",
+      "options": [
+        "Context manager protocol",
+        "Iterator protocol",
+        "Descriptor protocol"
+      ],
+      "answer": "Context manager protocol",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 142,
+      "question": "What is a Cartesian Tree?",
+      "options": [
+        "Heap-ordered BST",
+        "Regular BST",
+        "Unordered tree"
+      ],
+      "answer": "Heap-ordered BST",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 143,
+      "question": "What is the Traveling Salesman Problem?",
+      "options": [
+        "NP-hard problem",
+        "P problem",
+        "NP problem"
+      ],
+      "answer": "NP-hard problem",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 144,
+      "question": "What is the purpose of __iter__ and __next__?",
+      "options": [
+        "Iterator protocol",
+        "Context manager",
+        "Descriptor"
+      ],
+      "answer": "Iterator protocol",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 145,
+      "question": "What is a Treap?",
+      "options": [
+        "Tree + Heap",
+        "Tree + Map",
+        "Tree + Array"
+      ],
+      "answer": "Tree + Heap",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 146,
+      "question": "What is the Longest Common Subsequence?",
+      "options": [
+        "DP problem",
+        "Greedy problem",
+        "Divide and conquer"
+      ],
+      "answer": "DP problem",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 147,
+      "question": "What is the purpose of __setattr__?",
+      "options": [
+        "Intercept attribute assignment",
+        "Get attributes",
+        "Delete attributes"
+      ],
+      "answer": "Intercept attribute assignment",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 148,
+      "question": "What is a Suffix Tree?",
+      "options": [
+        "Compressed trie",
+        "Regular trie",
+        "Binary tree"
+      ],
+      "answer": "Compressed trie",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 149,
+      "question": "What is the Edit Distance problem?",
+      "options": [
+        "String similarity DP",
+        "String search",
+        "String sort"
+      ],
+      "answer": "String similarity DP",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 150,
+      "question": "What is the purpose of __getattribute__?",
+      "options": [
+        "Intercept all attribute access",
+        "Get missing attributes",
+        "Set attributes"
+      ],
+      "answer": "Intercept all attribute access",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 151,
+      "question": "What is a Persistent Data Structure?",
+      "options": [
+        "Preserves previous versions",
+        "Temporary structure",
+        "Mutable structure"
+      ],
+      "answer": "Preserves previous versions",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 152,
+      "question": "What is the Matrix Chain Multiplication?",
+      "options": [
+        "DP optimization",
+        "Greedy optimization",
+        "Brute force"
+      ],
+      "answer": "DP optimization",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 153,
+      "question": "What is the purpose of __hash__?",
+      "options": [
+        "Define hash value",
+        "Compare objects",
+        "String representation"
+      ],
+      "answer": "Define hash value",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    },
+    {
+      "id": 154,
+      "question": "What is a Van Emde Boas Tree?",
+      "options": [
+        "Integer set structure",
+        "String structure",
+        "Graph structure"
+      ],
+      "answer": "Integer set structure",
+      "topic": "DSA",
+      "skills": [
+        "Time Complexity",
+        "Data Structures"
+      ]
+    },
+    {
+      "id": 155,
+      "question": "What is the Rabin-Karp algorithm?",
+      "options": [
+        "String matching",
+        "Sorting",
+        "Searching"
+      ],
+      "answer": "String matching",
+      "topic": "Algorithms",
+      "skills": [
+        "Time Complexity",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 156,
+      "question": "What is the purpose of __eq__ and __ne__?",
+      "options": [
+        "Equality comparison",
+        "Ordering comparison",
+        "Hash comparison"
+      ],
+      "answer": "Equality comparison",
+      "topic": "Advanced Python",
+      "skills": [
+        "Recursion",
+        "OOP"
+      ]
+    }
+  ]
+}

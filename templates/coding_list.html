@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+
+    <h2>{{ level }} Coding Questions</h2>
+
+    {% if questions|length == 0 %}
+        <p>No questions available.</p>
+    {% else %}
+        <ul style="list-style:none; padding:0;">
+            {% for q in questions %}
+            <li style="margin-bottom:15px;">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <div>
+                        <h3 style="margin:0;">{{ q.title }}</h3>
+                        <p style="margin:5px 0; color:#aaa;">
+                            {{ q.description }}
+                        </p>
+                    </div>
+
+                    <a href="{{ url_for('coding_question', qid=q.id, level=level) }}"
+                       class="btn">
+                        Solve →
+                    </a>
+                </div>
+                <hr>
+            </li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+
+    <div style="margin-top:20px;">
+        <a href="{{ url_for('coding_select') }}" class="btn">
+            ← Change Difficulty
+        </a>
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select Coding Difficulty</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+{% include "navbar.html" %}
+
+<div class="container">
+    <h2>Select Coding Difficulty</h2>
+
+    <a class="btn primary" href="/coding?level=easy">Easy</a><br><br>
+    <a class="btn primary" href="/coding?level=medium">Medium</a><br><br>
+    <a class="btn primary" href="/coding?level=hard">Hard</a>
+</div>
+
+</body>
+</html>

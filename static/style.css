@@ -1,0 +1,438 @@
+/* ================= GLOBAL ================= */
+body {
+    margin: 0;
+    font-family: "Inter", Arial, sans-serif;
+    background: #0b0f14;        /* deep charcoal */
+    color: #e5e7eb;
+}
+
+/* ================= CONTAINERS ================= */
+.container {
+    max-width: 700px;
+    margin: 50px auto;
+    background: #121826;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #1f2937;
+}
+
+/* ================= TEXT ================= */
+h2 {
+    text-align: center;
+    color: #ffffff;
+}
+
+p {
+    font-size: 16px;
+    color: #e5e7eb;
+}
+
+.muted {
+    color: #9ca3af;
+}
+
+/* ================= FORM ================= */
+input[type="radio"] {
+    margin-right: 8px;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    background: #ffffff;
+    color: #0b0f14;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #e5e7eb;
+}
+
+/* ================= NAVBAR ================= */
+/* ================= NAVBAR ================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 14px 32px;
+    background: #0b0f14;
+    border-bottom: 1px solid #1f2937;
+}
+
+/* Logo */
+.logo {
+    font-size: 18px;
+    font-weight: 600;
+    color: #e5e7eb;
+}
+
+/* Tabs container */
+.nav-tabs {
+    display: flex;
+    gap: 12px;
+}
+
+/* Individual tab */
+.nav-tab {
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: #9ca3af;
+    background: #121826;
+    border: 1px solid #1f2937;
+    transition: all 0.25s ease;
+}
+
+/* Hover effect */
+.nav-tab:hover {
+    color: #ffffff;
+    background: #1f2937;
+}
+
+/* Active tab (manual for now) */
+.nav-tab.active {
+    color: #ffffff;
+    background: #1f2937;
+    border-color: #374151;
+}
+
+/* ================= DASHBOARD ================= */
+.dashboard {
+    padding: 40px;
+}
+
+/* Welcome */
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+/* ================= GRID ================= */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* ================= CARDS ================= */
+.card {
+    background: #121826;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #1f2937;
+}
+
+/* ================= USER ================= */
+.level {
+    display: inline-block;
+    background: #1f2937;
+    color: #e5e7eb;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.xp {
+    margin: 15px 0;
+}
+
+.progress-bar {
+    background: #1f2937;
+    height: 8px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress {
+    background: #e5e7eb;
+    height: 100%;
+}
+
+/* Stats */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+/* ================= METRICS ================= */
+.metric {
+    display: flex;
+    justify-content: space-between;
+    margin: 12px 0;
+}
+
+.green {
+    color: #22c55e;
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.btn.primary {
+    background: #ffffff;
+    color: #0b0f14;
+}
+
+.btn.primary:hover {
+    background: #e5e7eb;
+}
+
+.btn.secondary {
+    background: #1f2937;
+    color: #e5e7eb;
+}
+
+.btn.secondary:hover {
+    background: #374151;
+}
+
+.btn.small {
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+/* ================= AI CARD ================= */
+.recommendation {
+    margin-top: 30px;
+}
+
+.progress {
+    height: 100%;
+    background: #38bdf8;
+    width: 0%;
+}
+
+/* JS-free width handling */
+.progress[data-width] {
+    width: attr(data-width percentage);
+}
+
+/* ===== QUIZ RESULT ===== */
+.result-container {
+    text-align: center;
+}
+
+.circle-wrap {
+    margin: 30px auto;
+    width: 150px;
+    height: 150px;
+    background: #1e293b;
+    border-radius: 50%;
+}
+
+.circle {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.circle .mask,
+.circle .fill {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    border-radius: 50%;
+}
+
+.circle .mask {
+    clip: rect(0px, 150px, 150px, 75px);
+}
+
+.circle .fill {
+    clip: rect(0px, 75px, 150px, 0px);
+    background: #38bdf8;
+}
+
+.circle .inside-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: #020617;
+    line-height: 120px;
+    text-align: center;
+    margin: 15px;
+    color: #38bdf8;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    z-index: 10;
+}
+
+.result-text {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.result-actions {
+    margin-top: 30px;
+}
+
+.result-actions .btn {
+    margin: 0 10px;
+}
+
+/* ===== QUIZ RESULT CIRCLE ===== */
+.circle-wrap {
+    margin: 30px auto;
+    width: 150px;
+    height: 150px;
+    background: #1e293b;
+    border-radius: 50%;
+}
+
+.circle {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.circle .mask,
+.circle .fill {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    border-radius: 50%;
+}
+
+.circle .mask {
+    clip: rect(0px, 150px, 150px, 75px);
+}
+
+.circle .fill {
+    clip: rect(0px, 75px, 150px, 0px);
+    background: #38bdf8;
+}
+
+.circle .inside-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: #020617;
+    line-height: 120px;
+    text-align: center;
+    margin: 15px;
+    color: #38bdf8;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    z-index: 10;
+}
+
+/* ==== QUIZ RESULT ==== */
+.result-container { text-align: center; }
+
+.circle-wrap {
+    width: 150px;
+    height: 150px;
+    background: #1e293b;
+    border-radius: 50%;
+    margin: 20px auto;
+}
+
+.circle, .mask, .fill {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    border-radius: 50%;
+}
+
+.mask { clip: rect(0px, 150px, 150px, 75px); }
+.fill {
+    clip: rect(0px, 75px, 150px, 0px);
+    background: #38bdf8;
+}
+
+.inside-circle {
+    width: 120px;
+    height: 120px;
+    background: #020617;
+    border-radius: 50%;
+    line-height: 120px;
+    margin: 15px;
+    font-size: 26px;
+    color: #38bdf8;
+    position: absolute;
+}
+
+.review-card {
+    margin: 20px 0;
+    padding: 15px;
+    border-radius: 8px;
+    background: #020617;
+    border: 1px solid #1e293b;
+}
+
+.review-card.correct { border-left: 4px solid #22c55e; }
+.review-card.wrong { border-left: 4px solid #ef4444; }
+
+.correct-answer { color: #22c55e; }
+.wrong-answer { color: #ef4444; }
+
+.red { color: #ef4444; }
+
+.result-container {
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.testcase {
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.pass {
+    background: rgba(0, 255, 0, 0.08);
+    border-left: 5px solid #00ff99;
+}
+
+.fail {
+    background: rgba(255, 0, 0, 0.08);
+    border-left: 5px solid #ff4d4d;
+}
+
+.success { color: #00ff99; }
+.error { color: #ff4d4d; }
+
+pre {
+    background: #0b1220;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.hint-box {
+    margin-top: 15px;
+    padding: 12px;
+    background: #1e293b;
+    border-left: 4px solid #38bdf8;
+    color: #e5e7eb;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn.secondary {
+    background: #0f172a;
+    border: 1px solid #38bdf8;
+    color: #38bdf8;
+    margin-top: 10px;
+}

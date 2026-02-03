@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | AdaptiveLearn</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+{% include "navbar.html" %}
+
+<div class="dashboard">
+
+    <!-- HEADER -->
+    <div class="welcome">
+        <div class="welcome-text">
+            <h1>Welcome back 👋</h1>
+            <p class="muted">Your learning journey is looking great today.</p>
+        </div>
+
+        <div class="quick-actions">
+            <a href="/quiz/select" class="btn primary">Take a Quiz</a>
+            <a href="/coding" class="btn secondary">Practice Coding</a>
+        </div>
+    </div>
+
+    <!-- MAIN GRID -->
+    <div class="grid">
+
+        <!-- PROFILE / LEVEL CARD -->
+        <div class="card">
+            <h3>{{ stats.level }} Learner</h3>
+            <span class="level">Level {{ stats.level_no }}</span>
+
+            <div class="xp">
+                <p class="muted">XP Progress</p>
+                <div class="progress-bar">
+                    <div 
+                        class="progress"
+                        data-width="{{ stats.xp if stats.xp <= 100 else 100 }}">
+                    </div>
+                </div>
+                <small class="muted">{{ stats.xp }} XP</small>
+            </div>
+
+            <div class="stats">
+                <div>
+                    <h4>{{ stats.total_quizzes }}</h4>
+                    <p class="muted">Quizzes</p>
+                </div>
+                <div>
+                    <h4>{{ stats.total_coding }}</h4>
+                    <p class="muted">Coding</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ANALYTICS CARD -->
+        <div class="card">
+            <h3>Performance Analytics</h3>
+
+            <div class="metric">
+                <span class="muted">Overall Accuracy</span>
+                <b>{{ stats.accuracy }}%</b>
+            </div>
+
+            <div class="metric">
+                <span class="muted">Skill Velocity</span>
+                <b>
+                    {% if stats.accuracy >= 75 %}
+                        Fast
+                    {% elif stats.accuracy >= 40 %}
+                        Moderate
+                    {% else %}
+                        Slow
+                    {% endif %}
+                </b>
+            </div>
+
+            <div class="metric">
+                <span class="muted">Daily Streak</span>
+                <b class="green">3 Days</b>
+            </div>
+        </div>
+
+        <!-- BADGES CARD -->
+        <div class="card">
+            <h3>Your Badges</h3>
+
+            {% if stats.total_quizzes == 0 %}
+                <p class="muted">No badges yet.</p>
+                <p class="muted">Complete quizzes to unlock achievements.</p>
+            {% else %}
+                <p>🏅 Quiz Starter</p>
+            {% endif %}
+        </div>
+
+    </div>
+
+    <!-- AI RECOMMENDATION -->
+    <div class="card recommendation">
+        <h3>🤖 AI Recommendation</h3>
+
+        <div class="ai-content">
+            <div>
+                {% if stats.accuracy < 50 %}
+                    <p><strong>Focus on Programming Basics</strong></p>
+                    <p class="muted">
+                        Strengthening fundamentals will improve your accuracy.
+                    </p>
+                {% elif stats.accuracy < 75 %}
+                    <p><strong>Practice Intermediate Topics</strong></p>
+                    <p class="muted">
+                        You are progressing well. Try medium-level challenges.
+                    </p>
+                {% else %}
+                    <p><strong>Challenge Yourself</strong></p>
+                    <p class="muted">
+                        You’re doing great! Attempt harder quizzes and coding problems.
+                    </p>
+                {% endif %}
+            </div>
+
+            <a href="/quiz/select" class="btn primary small">Go to Quiz →</a>
+        </div>
+    </div>
+
+</div>
+
+<!-- PROGRESS BAR SCRIPT -->
+<script>
+document.querySelectorAll('.progress').forEach(bar => {
+    const width = bar.getAttribute('data-width');
+    bar.style.width = width + '%';
+});
+</script>
+
+</body>
+</html>

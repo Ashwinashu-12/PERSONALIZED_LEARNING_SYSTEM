@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+{% include "navbar.html" %}
+
+<div class="container result-container">
+
+    <h2>{{ level.capitalize() }} Quiz Completed 🎉</h2>
+
+    <!-- CIRCLE -->
+    <div class="circle-wrap" data-percent="{{ percentage }}">
+        <div class="circle">
+            <div class="mask full"><div class="fill"></div></div>
+            <div class="mask half"><div class="fill"></div></div>
+            <div class="inside-circle">{{ percentage }}%</div>
+        </div>
+    </div>
+
+    <p>You answered <b>{{ score }}</b> out of <b>{{ total }}</b> correctly</p>
+
+    <hr>
+
+    <h3>Question-wise Review</h3>
+
+    {% for item in review %}
+    <div class="review-card {% if item.is_correct %}correct{% else %}wrong{% endif %}">
+        <p><strong>Q{{ loop.index }}. {{ item.question }}</strong></p>
+
+        <ul>
+            {% for option in item.options %}
+                <li
+                {% if option == item.correct_answer %}
+                    class="correct-answer"
+                {% elif option == item.user_answer %}
+                    class="wrong-answer"
+                {% endif %}
+                >
+                    {{ option }}
+                </li>
+            {% endfor %}
+        </ul>
+
+        {% if item.is_correct %}
+            <p class="green">✔ Correct</p>
+        {% else %}
+            <p class="red">✘ Wrong (Correct: {{ item.correct_answer }})</p>
+        {% endif %}
+    </div>
+    {% endfor %}
+
+    <div class="result-actions">
+        <a href="/quiz/select" class="btn secondary">Try Again</a>
+        <a href="/" class="btn primary">Dashboard</a>
+    </div>
+
+</div>
+
+<script>
+const percent = document.querySelector('.circle-wrap').dataset.percent;
+const degree = percent * 1.8;
+document.querySelectorAll('.fill').forEach(el => {
+    el.style.transform = `rotate(${degree}deg)`;
+});
+</script>
+
+</body>
+</html>

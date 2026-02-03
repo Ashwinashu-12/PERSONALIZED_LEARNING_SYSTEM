@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Connection Test</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #0f172a;
+            color: #e2e8f0;
+        }
+
+        .test-section {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #60a5fa;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #818cf8;
+            margin-bottom: 15px;
+        }
+
+        button {
+            background: linear-gradient(135deg, #7c3aed 0%, #3b82f6 100%);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-right: 10px;
+            margin-bottom: 10px;
+        }
+
+        button:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+        .result {
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 16px;
+            margin-top: 15px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .success {
+            color: #10b981;
+        }
+
+        .error {
+            color: #ef4444;
+        }
+
+        .info {
+            color: #60a5fa;
+        }
+
+        pre {
+            margin: 0;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>🔧 AI Learning Platform - API Connection Test</h1>
+
+    <div class="test-section">
+        <h2>Backend Status</h2>
+        <p>Frontend: <span class="success">✓ Running on localhost:3000</span></p>
+        <p>Backend: <span id="backend-status" class="info">⏳ Testing...</span></p>
+    </div>
+
+    <div class="test-section">
+        <h2>API Endpoint Tests</h2>
+        <button onclick="testEndpoint('/api/skills/mastery', 'skills')">Test Skills API</button>
+        <button onclick="testEndpoint('/api/dashboard/stats', 'dashboard')">Test Dashboard API</button>
+        <button onclick="testEndpoint('/api/progress', 'progress')">Test Progress API</button>
+        <button onclick="testEndpoint('/api/streak/current', 'streak')">Test Streak API</button>
+        <button onclick="testEndpoint('/api/recommendations', 'recommendations')">Test Recommendations API</button>
+        <button onclick="testAll()">Test All Endpoints</button>
+        <div id="results" class="result"></div>
+    </div>
+
+    <script>
+        const API_BASE = `http://${window.location.hostname}:5000`;
+
+        async function checkBackendStatus() {
+            try {
+                const response = await fetch(`${API_BASE}/api/skills/mastery`);
+                const statusEl = document.getElementById('backend-status');
+                if (response.ok) {
+                    statusEl.innerHTML = '<span class="success">✓ Running on localhost:5000</span>';
+                } else {
+                    statusEl.innerHTML = '<span class="error">✗ Backend returned error</span>';
+                }
+            } catch (error) {
+                document.getElementById('backend-status').innerHTML =
+                    '<span class="error">✗ Cannot connect to backend (not running or CORS issue)</span>';
+            }
+        }
+
+        async function testEndpoint(endpoint, name) {
+            const resultsDiv = document.getElementById('results');
+            resultsDiv.innerHTML += `<div class="info">Testing ${name}...</div>`;
+
+            try {
+                const response = await fetch(`${API_BASE}${endpoint}`);
+                const data = await response.json();
+
+                resultsDiv.innerHTML += `
+                    <div class="success">✓ ${name} API Success</div>
+                    <pre>${JSON.stringify(data, null, 2)}</pre>
+                    <hr style="border-color: #334155; margin: 20px 0;">
+                `;
+            } catch (error) {
+                resultsDiv.innerHTML += `
+                    <div class="error">✗ ${name} API Failed: ${error.message}</div>
+                    <hr style="border-color: #334155; margin: 20px 0;">
+                `;
+            }
+        }
+
+        async function testAll() {
+            document.getElementById('results').innerHTML = '<div class="info">Running all tests...</div>';
+            await testEndpoint('/api/skills/mastery', 'Skills');
+            await testEndpoint('/api/dashboard/stats', 'Dashboard Stats');
+            await testEndpoint('/api/progress', 'Progress');
+            await testEndpoint('/api/streak/current', 'Streak');
+            await testEndpoint('/api/recommendations', 'Recommendations');
+        }
+
+        // Check backend status on load
+        checkBackendStatus();
+    </script>
+</body>
+
+</html>
